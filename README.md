@@ -10,3 +10,6 @@
 cd "day12"
 pdflatex -interaction=nonstopmode lesson.tex
 ```
+
+## Git practice
+Completed 3 commits for Day 12 assignment.
